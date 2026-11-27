@@ -2,5 +2,6 @@
 /.settings/
 .classpath
 .project
-# JAXB xjc episode bindings. The engine compiles the generated Java under src/de, not these files.
+/bazel-*
+# JAXB xjc episode output, if the schema is compiled locally.
 /src/META-INF/
