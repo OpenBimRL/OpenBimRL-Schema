@@ -2,3 +2,5 @@
 /.settings/
 .classpath
 .project
+# JAXB xjc episode bindings. The engine compiles the generated Java under src/de, not these files.
+/src/META-INF/
